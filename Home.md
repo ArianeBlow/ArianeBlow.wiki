@@ -1,1 +1,1 @@
-Welcome to the ArianeBlow wiki!
+Salut :octocat: 
