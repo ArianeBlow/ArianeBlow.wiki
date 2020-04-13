@@ -20,7 +20,7 @@ Le CTF est noté en "facile", on se doute donc qu'il n'y à ni firewall ni IDS/I
 
 scann nmap : 
 
-[url=https://zupimages.net/viewer.php?id=20/16/g8ug.png][img]https://zupimages.net/up/20/16/g8ug.png[/img][/url]
+<a href="https://zupimages.net/viewer.php?id=20/16/g8ug.png"><img src="https://zupimages.net/up/20/16/g8ug.png" alt="" /></a>
 
 3 ports ouverts, FTP,SSH et HTTP.
 
