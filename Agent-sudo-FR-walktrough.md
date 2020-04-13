@@ -1,18 +1,18 @@
 # **CTF Agent-sudo FR walktrough de TryHackMe.com**
 
 Les outils : 
-nmap
-gobuster
-BurpSuite
-FileZilla
-Stegosuite
-StegCracker (https://github.com/Paradoxis/StegCracker)
-binwalk
-zip2john
-THC-hydra
-hashcat
-exploit-db
-CERVEAU
+* nmap
+* gobuster
+* BurpSuite
+* FileZilla
+* Stegosuite
+* StegCracker (https://github.com/Paradoxis/StegCracker)
+* binwalk
+* zip2john
+* THC-hydra
+* hashcat
+* exploit-db
+* CERVEAU
 
 ## foot/finger-printing
 
@@ -38,6 +38,9 @@ Sur la page on peux lire :
 <a href="https://zupimages.net/viewer.php?id=20/16/in1h.png"><img src="https://zupimages.net/up/20/16/in1h.png" alt="" /></a>
 
 Les infos : Je vais devoir trouver un "codename" que je vais mettre à la place d'un user-agent pour accéder à la page dont j'ai besoin pour avancer dans le CTF, je voie la signature plus bas de "Agent R", nous avons donc un indice sur la convention de nommage. 
+
+## Hacktivitie
+
 Je vais donc utiliser BurpSuite et le mode intruder pour brut-forcer (mode sniper) cette variable et trouver la lettre de mon "Agent" (on peu le faire à la main mais j'ai pas envie de me taper 25 voir 50 (MAJ et minuscule) caractères à la main).
 
 Donc une wordlist avec l'alphabet en MAJ et min, je me mets derrière le proxy Burp^Suite, je refresh ma page, j'envoie la requête dans l'intruder, je prepare la variable, mon payload et je lance. 
@@ -96,8 +99,8 @@ hashcat :
 
 Je tombe sur un doc TXT, ou il y a une string en base 64, toi même tu sais "echo <string> | base64 -d" et vous aurez le MDP pour ouvrir le second fichier qu'on à déjà cassé avec 'StegoCracker'.
 
-*********************
-GET SHELL ! 
+
+## GET SHELL ! 
 
 On peut se connecter via SSH avec le nouveau USER/MDP, j'arrive tout de suite sur l'user flag dans /home/<username>
 
@@ -105,7 +108,7 @@ On peut se connecter via SSH avec le nouveau USER/MDP, j'arrive tout de suite su
 
 (je ne vais pas ici répondre à une question sur le CTF, mais faire l'escalade de priv' et choper le root flag, à vous de vous débrouiller pour comprendre le petit "défis" lié à la photo présente dans le dossier de l'user, si vous n'y arrivez pas, try harder !)
 
-PrivESC : 
+## PrivESC : 
 
 Voyons si je suis suodeur, et voyons s'il ne se cache pas un petit bin que je pourrais exploiter ! 
 
@@ -125,4 +128,4 @@ Il y a ici le root flag mais aussi une réponse à un question du CTF 👍
 
 temps de résolution 1:20 pour ma pars, j'aurais pu faire mieux !
 
-Game Over !
+## Game Over !
