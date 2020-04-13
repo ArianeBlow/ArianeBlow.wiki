@@ -19,7 +19,7 @@ CERVEAU
 Le CTF est noté en "facile", on se doute donc qu'il n'y à ni firewall ni IDS/IPS ou autre fail2ban sur la machine cible, j'ai donc lancé un scann plutôt agressif sur la machine.
 
 scann nmap : 
-![nmapscann](https://zupimages.net/viewer.php?id=20/16/g8ug.png)
+![]([url=https://zupimages.net/viewer.php?id=20/16/g8ug.png][img]https://zupimages.net/up/20/16/g8ug.png[/img][/url]))
 
 3 ports ouverts, FTP,SSH et HTTP.
 
